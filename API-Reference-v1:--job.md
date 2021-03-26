@@ -17,7 +17,7 @@ Accepts: GET, POST
 | 204 | No free hosts available to get a Job for. (Body will be empty) |
 | 500 | Internal server error. |
 
-Example output for 201 response:
+Example output for code 201 response:
 
 ```[json]
 {
@@ -71,16 +71,18 @@ Example output for 201 response:
 | 409 | Submitted Job ID has timed out or was already completed. |
 | 500 | Internal server error. |
 
-Note: Codes 
+_Note: Codes 404 and 409 are not implemented currently, but are planned in future releases._
 
-```
+Body content is required for this endpoint. The body must take the form of:
+
+```[json]
 {
     "ping_sent": 0,
     "ping_respond": 0,
     "services": [{
             "port": 80,
             "protocol": "tcp",
-            "status": "pass|reset|timeout|refused|invalid",
+            "status": "pass",
             "content": {
                 "status": 100
             }
