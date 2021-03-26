@@ -1,4 +1,4 @@
-# Endpoint /job/
+# Endpoint /api/job/
 
 ## Requirements
 - Monitor Token
