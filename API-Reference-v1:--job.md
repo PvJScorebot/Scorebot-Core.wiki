@@ -88,6 +88,11 @@ Body content is required for this endpoint. The body must take the form of:
             }
         },
         {
+            "port": 21,
+            "protocol": "tcp",
+            "status": "refused"
+        },
+        {
             "port": 400,
             "protocol": "tcp",
             "status": "pass|reset|timeout|refused|invalid"
@@ -96,17 +101,17 @@ Body content is required for this endpoint. The body must take the form of:
 }
 ```
 
-Notes
-- "ping_sent" and "ping_respond" must be zero or greater
-	- "ping_respond" cannot be smaller than "ping_sent"
+### Notes
+- "ping_sent" and "ping_respond" must be greater than or equal to zero.
+  - "ping_respond" cannot be smaller than "ping_sent".
 - "services" is optional and may be omitted.
 - Each "service" sub-object must have "status", "port" and "protocol". 
-	- "protocol" can only be "tcp" or "udp".
-	- "status" must be one of the following
-		- "pass" - Connection completed without errors.
-		- "reset" - Connection was reset by the host.
-		- "timeout" - Connect timeout occurred. (Does not matter in which part of connection).
-		- "refused" - Connection to host was refused.
-		- "invalid" - Other unspecified connection error.
+  - "protocol" can only be "tcp" or "udp".
+  - "status" must be one of the following
+    - "pass" - Connection completed without errors.
+    - "reset" - Connection was reset by the host.
+    - "timeout" - Connect timeout occurred. (Does not matter in which part of connection).
+    - "refused" - Connection to host was refused.
+    - "invalid" - Other unspecified connection error.
 - "content" is optional and may be omitted.
-	- If supplied, will contain "
+  - If supplied, must contain "status" as an integer of score value.
