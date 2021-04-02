@@ -73,7 +73,26 @@ Example output for code 201 response:
 
 _Note: Codes 404 and 409 are not implemented currently, but are planned in future releases._
 
-Body content is required for this endpoint. The body must take the form of:
+Body content is required for this endpoint.
+Body content schema:
+```[json]
+{
+    "ping_sent": <int (>=0), required>,
+    "ping_respond": <int (>=0 and <= ping_sent), required>,
+    "services": <object list, optional> [
+        {
+            "port": <int (>0), required>,
+            "protocol": <string ("tcp" or "udp"), required>,
+            "status": <string ("pass", "reset", "timeout", "refused" or "invalid"), required>,
+            "content": <object, optional> {
+                "status": <int (>=0 and <=100), required>
+            }
+        }
+    ]
+}
+```
+
+The body must take the form of:
 
 ```[json]
 {
