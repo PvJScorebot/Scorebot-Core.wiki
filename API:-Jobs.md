@@ -74,7 +74,7 @@ Example output for code 201 response:
 _Note: Codes 404 and 409 are not implemented currently, but are planned in future releases._
 
 Body content is required for this endpoint.
-Body content schema:
+The body must take the form of:
 ```[json]
 {
     "ping_sent": <int (>=0), required>,
@@ -92,7 +92,7 @@ Body content schema:
 }
 ```
 
-The body must take the form of:
+Example:
 
 ```[json]
 {
