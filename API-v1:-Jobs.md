@@ -9,7 +9,7 @@
 
 Accepts: GET, POST
 
-## GET
+## GET /v1/api/job
 
 | Status Response | Meaning |
 |:----------------|:--------|
@@ -64,7 +64,7 @@ Example output for code 201 response:
 - "service.content" is optional, but will have "type" if supplied.
   - "content" field may be omitted, which means empty or no content.
 
-## POST
+## POST /v1/api/job
 
 | Status Response | Meaning |
 |:----------------|:--------|
