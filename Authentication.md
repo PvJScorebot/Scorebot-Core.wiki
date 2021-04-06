@@ -10,3 +10,10 @@ There are two headers that can be used.
 
 - APIv1 and APIv2: ```SBE-AUTH: <Token UUID>``` _deprecated_
 - APIv2: ```Authentication: <Token UUID>```
+
+HTTP Responses will always follow the form of 401 -> 403.
+
+| Status Response | Meaning |
+|:----------------|:--------|
+| 401 | Authentication token is missing. |
+| 403 | Missing permission or token is not valid for this endpoint. |
