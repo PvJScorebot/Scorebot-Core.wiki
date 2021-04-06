@@ -33,7 +33,7 @@ Example 200 output:
 
 ```[json]
 {
-  "rate": 1.0
+    "rate": 1.0
 }
 ```
 
