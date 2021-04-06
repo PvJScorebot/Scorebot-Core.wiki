@@ -72,7 +72,6 @@ Example output for code 201 response:
 | 400 | Invalid body or bad Job request type. |
 | 401 | Missing token. |
 | 403 | Token is not a monitor token. |
-| 500 | Internal server error. |
 | 404 | Submitted Job ID does not exist. |
 | 409 | Submitted Job ID has timed out or was already completed. |
 | 500 | Internal server error. |
