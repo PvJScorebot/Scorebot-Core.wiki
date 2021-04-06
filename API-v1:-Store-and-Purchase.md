@@ -18,7 +18,9 @@ Accepts: GET, POST
 
 ### Parameters
 
-TeamID -> TeamID
+- Team ID
+
+Examples:
 
 ```[text]
 GET /api/v1/purchase/10
@@ -35,15 +37,37 @@ Example 200 output:
 }
 ```
 
-POST /purchase/(?P<team_id>[0-9]+)
+## POST
+
+| Status Response | Meaning |
+|:----------------|:--------|
+| 200 | Purchase processed. |
+| 400 | Order data is invalid. |
+| 401 | Missing token. |
+| 403 | Missing or invalid permissions. |
+| 404 | Team ID is invalid. |
+| 500 | Internal server error. |
+
+### Notes
+
+- JSON "team" attribute will be omitted in newer releases.
+- JSON "order[].item" is recommended to be under 150 characters long.
+ - If not, the API will truncate it before committing.
+
+Example Submission:
+
+```[json]
 {
-  "team": team store id,
-  "order": [
-   {
-     "item": "item name/desc", (must be <150c)
-     "price": "item value
-   }
-  ]
+    "team": <store_id>,
+    "order": [
+        {
+            "item": "PaloAlto Firewall"
+            "price": 9001
+        },
+        {
+            "item": "Item Name or Description",
+            "price": <int score value>
+        }
+    ]
 }
-400 - invalud order data
-200 - processed
+```
