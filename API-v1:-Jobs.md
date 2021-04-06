@@ -15,6 +15,9 @@ Accepts: GET, POST
 |:----------------|:--------|
 | 201 | New Job created. |
 | 204 | No free hosts available to get a Job for. (Body will be empty) |
+| 401 | Missing token. |
+| 403 | Token is not a monitor token. |
+| 404 | No games assigned to the token are running. |
 | 500 | Internal server error. |
 
 Example output for code 201 response:
@@ -67,6 +70,9 @@ Example output for code 201 response:
 |:----------------|:--------|
 | 200 | Job accepted |
 | 400 | Invalid body or bad Job request type. |
+| 401 | Missing token. |
+| 403 | Token is not a monitor token. |
+| 500 | Internal server error. |
 | 404 | Submitted Job ID does not exist. |
 | 409 | Submitted Job ID has timed out or was already completed. |
 | 500 | Internal server error. |
