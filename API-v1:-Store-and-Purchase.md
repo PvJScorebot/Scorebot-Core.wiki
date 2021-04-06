@@ -55,10 +55,10 @@ Example 200 output:
 Examples:
 
 ```[text]
-GET /api/v1/purchase/10
-GET /api/v1/purchase/5
-GET /api/v1/purchase/100
-GET /api/v1/purchase/9999
+POST /api/v1/purchase/10
+POST /api/v1/purchase/5
+POST /api/v1/purchase/100
+POST /api/v1/purchase/9999
 ```
 
 ### Notes
