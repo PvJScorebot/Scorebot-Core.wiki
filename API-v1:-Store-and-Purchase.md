@@ -6,7 +6,7 @@
 
 Accepts: GET, POST
 
-## GET
+## GET /v1/purchase/(?P<team_id>[0-9]+)
 
 | Status Response | Meaning |
 |:----------------|:--------|
@@ -37,7 +37,7 @@ Example 200 output:
 }
 ```
 
-## POST
+## POST /v1/purchase/(?P<team_id>[0-9]+)
 
 | Status Response | Meaning |
 |:----------------|:--------|
