@@ -48,6 +48,19 @@ Example 200 output:
 | 404 | Team ID is invalid. |
 | 500 | Internal server error. |
 
+### Parameters
+
+- Team ID
+
+Examples:
+
+```[text]
+GET /api/v1/purchase/10
+GET /api/v1/purchase/5
+GET /api/v1/purchase/100
+GET /api/v1/purchase/9999
+```
+
 ### Notes
 
 - JSON "team" attribute will be omitted in newer releases.
