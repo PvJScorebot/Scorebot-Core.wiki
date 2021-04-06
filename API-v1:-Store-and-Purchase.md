@@ -65,7 +65,7 @@ GET /api/v1/purchase/9999
 
 - JSON "team" attribute will be omitted in newer releases.
 - JSON "order[].item" is recommended to be under 150 characters long.
- - If not, the API will truncate it before committing.
+  - If longer than 150 characters, the API will truncate it before committing.
 
 Example Submission:
 
