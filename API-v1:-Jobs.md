@@ -82,6 +82,7 @@ Body content is required for this endpoint.
 The body must take the form of:
 ```[json]
 {
+    "id": <job ID submitting, required>,
     "ping_sent": <int (>=0), required>,
     "ping_respond": <int (>=0 and <= ping_sent), required>,
     "services": <object list, optional> [
@@ -101,6 +102,7 @@ Example:
 
 ```[json]
 {
+    "id": 9001,
     "ping_sent": 0,
     "ping_respond": 0,
     "services": [{
